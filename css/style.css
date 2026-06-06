@@ -1,0 +1,25 @@
+/* Apply global font */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Add shadow to cards */
+.card {
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* Style buttons */
+.btn {
+  border-radius: 25px;
+}
+
+/* Highlight middle card slightly bigger */
+.border-primary {
+  transform: scale(1.05);
+}
